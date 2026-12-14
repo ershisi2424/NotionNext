@@ -46,6 +46,8 @@ def prepare_search_metadata(content, path):
 
 
 def crawl_response(path):
+    if path == '/9c61f46098d7497cae716b2203d2a470.txt':
+        return 'text/plain; charset=utf-8', b'9c61f46098d7497cae716b2203d2a470'
     if path == '/google77e9676814df35db.html':
         return 'text/html; charset=utf-8', b'google-site-verification: google77e9676814df35db.html'
     if path == '/robots.txt':

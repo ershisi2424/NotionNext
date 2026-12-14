@@ -21,6 +21,10 @@
   },
   "rewrites": [
     {
+      "source": "/9c61f46098d7497cae716b2203d2a470.txt",
+      "destination": "/api/showcase?__showcase_path=/9c61f46098d7497cae716b2203d2a470.txt"
+    },
+    {
       "source": "/__showcase/v/:version/:path*",
       "destination": "/blog/__showcase-assets/v/:version/:path*"
     },
