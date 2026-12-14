@@ -30,9 +30,10 @@ def prepare_search_metadata(content, path):
     title, description = PAGE_METADATA[route]
     document = content.decode('utf-8')
     document = re.sub(r'<title\b[^>]*>.*?</title>', '', document, flags=re.I | re.S)
-    document = re.sub(r'<meta\b(?=[^>]*(?:name|property)=[\"\'](?:description|author|og:[^\"\']*|twitter:[^\"\']*|showcase-seo-[^\"\']*)[\"\'])[^>]*>', '', document, flags=re.I)
+    document = re.sub(r'<meta\b(?=[^>]*(?:name|property)=[\"\'](?:description|author|baidu-site-verification|og:[^\"\']*|twitter:[^\"\']*|showcase-seo-[^\"\']*)[\"\'])[^>]*>', '', document, flags=re.I)
     document = re.sub(r'<link\b(?=[^>]*rel=[\"\']canonical[\"\'])[^>]*>', '', document, flags=re.I)
     document = re.sub(r'<script\b(?=[^>]*type=[\"\']application/ld\+json[\"\'])[^>]*>.*?</script>', '', document, flags=re.I | re.S)
+    document = document.replace('</head>', '<meta name="baidu-site-verification" content="codeva-DvX0OwFluq"></head>', 1) if SITE_URL == 'https://242424.art' else document
     canonical = SITE_URL + route
     tags = f'<title>{escape(title)}</title><link rel="canonical" href="{escape(canonical, quote=True)}">'
     for name, value in [('description', description), ('showcase-seo-title', title), ('showcase-seo-description', description), ('og:title', title), ('og:description', description), ('og:url', canonical), ('og:type', 'website'), ('og:site_name', '二十四调试'), ('twitter:card', 'summary'), ('twitter:title', title), ('twitter:description', description)]:
