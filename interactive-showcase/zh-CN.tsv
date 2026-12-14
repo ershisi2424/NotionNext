@@ -5,10 +5,10 @@ Work	作品
 About	关于
 Playground	游戏空间
 Contact	联系
-Resume	简历
+Resume	介绍
 Menu	菜单
-Available for full-time and freelance work	接受多种模式专业合作
-Senior front-end developer. Product UI and interactive 3D for the web.	专注于专业相机直播调试
+Available for full-time and freelance work	接受不同合作模式
+Senior front-end developer. Product UI and interactive 3D for the web.	专注于专业相机直播高清调试
 See my work	查看我的作品
 Scroll to see the work	向下滚动查看更多
 01 / Work	01 / 作品
@@ -19,10 +19,10 @@ Selected work	个人作品
 Seven products I built or led the frontend for, from an icon library with 300,000 users to email tools.	多个直播间或多张照片由Sony专业相机配合专业调色调试而成。
 A bilingual wishlist app. Friends coordinate gifts without spoiling the surprise.	用 Sony A7M5 记录重庆城市风光、建筑与两江夜景。
 An icon library for designers and developers, across web, desktop and Figma.	按主播风格和直播场景调试美颜、灯光与画面
-Campaign dashboard, email designer and a visual automation builder.	用独特的 OBS 调试插件校正亮度、统一色彩，并按场景配置着色器效果。
-Rebrand and new app interface for a DevOps platform for game studios.	快手竖屏直播画面调试，涵盖多人舞台和单人人像。
-Sales pages and dashboard UI for an email delivery platform.	从麦克风增益、耳返与推流路由入手，再通过均衡和动态处理调整人声音色。
-A browser 3D editor for posing and rendering NFT characters.	按预算搭建灯光，按直播间调试画面。
+Campaign dashboard, email designer and a visual automation builder.	用独特的 OBS 调试插件进行精细化色彩和清晰度调试。。
+Rebrand and new app interface for a DevOps platform for game studios.	包含竖屏，横屏，单播，团播的精细调试
+Sales pages and dashboard UI for an email delivery platform.	从零开始，搭建专属的声音。
+A browser 3D editor for posing and rendering NFT characters.	设计 · 安装 · 调试 ·售后 · 维护
 A scroll-driven 3D landing page with custom WebGL effects.	从零设计搭建室外大舞台，协调自然光与舞台灯光，调出自然、有层次的直播画面。
 1 month	夏季
 to build and launch	重庆拍摄
@@ -96,7 +96,7 @@ Back to top ↑	回到顶部 ↑
 All work	全部作品
 Live	已上线
 Shipped	已交付
-The problem	项目挑战
+The problem	项目内容
 What I built	我的实现
 Screens	界面截图
 Hard parts	技术难点
@@ -206,21 +206,21 @@ Experience, newest first	工作经历（从新到旧）
 My own product: one wishlist link, and friends coordinate gifts privately so nobody buys the same thing twice. English and Persian, Telegram alerts. Designed, built and launched in one month.	A7M5 A7C2 24-70GM2 16-35GM2 器材拍摄
 Traditional wishlists fall short: friends accidentally buy the same gift, expensive gifts are hard to coordinate, reservations often reveal who bought what and ruin the surprise, sharing across messaging apps is cumbersome, and few solutions support multilingual users or modern messaging integrations. Giftbede was built as a privacy-first social experience to fix that.	传统愿望清单容易导致重复购买，昂贵的礼物也难以分摊。预订信息常常暴露送礼者，跨消息应用分享也不便，多语言和消息集成更不普及。Giftbede 以隐私为先，解决这些送礼协作问题。
 Giftbede is built around one idea: share one link and let everyone coordinate gifts privately. The platform includes personal wishlists, private and partial gift reservations, smart gift previews, Telegram notifications, private group chats for co-reservers, public profile sharing, social following, and English & Persian (RTL) support, all with privacy, usability, and mobile-first interactions in mind.	Giftbede 的核心是用一个链接让大家私下协调送礼。平台提供个人清单、匿名及部分预订、智能礼物预览、Telegram 通知、共同预订者群聊、公开资料分享和关注功能，支持英语和从右至左排列的波斯语，优先考虑隐私、易用性与移动端。
-A single icon ecosystem: the Iconly Pro website, a Windows app, a Figma plugin and shared APIs, so designers find and use icons without leaving their tools. Built at Piqo Design.	根据主播的妆造、灯光和机位，调整美颜、肤色与曝光，并在直播伴侣预览和手机端回看中核对效果。
+A single icon ecosystem: the Iconly Pro website, a Windows app, a Figma plugin and shared APIs, so designers find and use icons without leaving their tools. Built at Piqo Design.	对抖音直播的美颜画面进行深度美化和调试，通过不同主播适配不同妆造风格。
 Designers and developers often struggle with fragmented icon libraries that lack consistency across platforms and design tools. Iconly Pro needed a scalable web platform for browsing and downloading icons, a desktop app for offline access, a Figma plugin in designers' workflows, a unified experience across every platform, and a maintainable architecture for continuous icon releases.	图标库分散在不同平台和工具中，体验往往不一致。Iconly Pro 需要一个可扩展的浏览下载网站、离线桌面应用和可融入工作流的 Figma 插件，还需要统一跨平台体验，并支持持续发布新图标。
 I built a unified ecosystem where designers could discover, preview, and use icons across multiple environments without disrupting their workflow: the Iconly Pro website, a Windows desktop application, a Figma plugin, reusable APIs shared across platforms, and optimised search and asset delivery.	我打通了 Iconly Pro 网站、Windows 应用和 Figma 插件，搭建跨平台复用的 API，并优化搜索及素材分发。设计师可以在各个环境中直接发现、预览和使用图标。
-Front-end for an email marketing product: the campaign dashboard, a drag-and-drop email designer and a visual automation flow builder.	我的调试优势是把画面问题拆成可独立验证的滤镜环节：用亮度校正器处理局部明暗，用 OBS 调色器统一肤色和色调，再用着色器特效滤镜处理素材边缘或定制效果。
+Front-end for an email marketing product: the campaign dashboard, a drag-and-drop email designer and a visual automation flow builder.	对OBS进行画质，兼顾性能输出和高清直播。
 Marketing automation products need multiple complex interfaces that stay intuitive while handling large amounts of data and sophisticated workflows. Campaign Lark required a scalable campaign dashboard, a visual automation builder for customer journeys, a flexible yet approachable email designer, a modern marketing website for acquisition, and a maintainable frontend architecture for rapid feature development.	营销自动化平台需要处理大量数据和复杂流程，同时保持界面直观。Campaign Lark 需要可扩展的仪表盘、客户旅程编辑器、灵活易用的邮件设计器、面向获客的营销网站，以及便于快速交付功能的前端架构。
 I developed a modular frontend architecture so different parts of the platform could evolve independently while keeping a consistent UX. That included a responsive campaign dashboard, an interactive email editor, a node-based automation flow builder, the public marketing website, and a shared reusable UI component system across the product.	我采用模块化前端架构，让各部分可以单独演进并保持体验一致。成果包括响应式仪表盘、交互邮件编辑器、基于节点的流程编辑器、公开营销网站和共用组件库。
-Turned a new brand into a marketing site and a redesigned product UI for a DevOps platform built for game studios, and kept the rebrand on schedule.	舞台场景保留逆光轮廓与地面反射，人像场景侧重肤色、眼镜反光和深色背景的层次。
-As the product matured, its visual identity and user experience no longer reflected the company's direction or the quality of the platform. The project needed a complete marketing website redesign, a refreshed product interface, a scalable design system, consistent branding across all customer touchpoints, and coordination between design, development, and stakeholders throughout the rebrand.	舞台灯光变化快，多人走位容易超出竖屏构图；切到单人人像时，补光、白平衡和曝光又需要重新核对。
-I translated the new brand strategy into a cohesive digital experience by redesigning both the marketing website and the application interface: building the site in Webflow, designing a modern product UI, creating reusable UI patterns, aligning product and website under one visual language, and coordinating development so the rebrand shipped on schedule.	分别配置舞台全景和单人人像。先定机位与曝光，再检查肤色和灯光反射，最后用手机端试播回看两种场景的画面。
+Turned a new brand into a marketing site and a redesigned product UI for a DevOps platform built for game studios, and kept the rebrand on schedule.	针对快手直播的特点进行优化调试，达到柔美清晰的开播画面。
+As the product matured, its visual identity and user experience no longer reflected the company's direction or the quality of the platform. The project needed a complete marketing website redesign, a refreshed product interface, a scalable design system, consistent branding across all customer touchpoints, and coordination between design, development, and stakeholders throughout the rebrand.	快手和抖音美颜侧重点不同，需要结合现场特点进行构图灯光的专业调试
+I translated the new brand strategy into a cohesive digital experience by redesigning both the marketing website and the application interface: building the site in Webflow, designing a modern product UI, creating reusable UI patterns, aligning product and website under one visual language, and coordinating development so the rebrand shipped on schedule.	多端画面统一，肤色白皙突出。
 Sales pages and dashboard UI for Maileroo, a transactional email delivery platform based in Melbourne.	调试从收音开始：先处理底噪、削波和重复采集，再按讲话或演唱调整均衡、去齿音和压缩。最后以直播端回听核对音色、音量与清晰度。
 Maileroo needed a modern, high-performance web platform that could convert visitors into customers while providing an intuitive dashboard for managing email infrastructure. The challenge was balancing marketing-focused landing pages with a complex application interface, all while maintaining excellent SEO, performance, and scalability.	Maileroo 需要高性能平台来转化访客，并提供便于管理邮件基础设施的仪表盘。难点是在营销落地页和复杂应用之间取得平衡，同时保证搜索优化、性能和可扩展性。
 I developed a component-driven frontend using React and Next.js so marketing pages and the application dashboard shared a consistent design system. The marketing site was optimised for fast loading and search visibility; the dashboard used reusable components that handle numerous UI states without sacrificing maintainability.	我使用 React 和 Next.js 搭建组件化前端，让营销页面与应用仪表盘共享设计系统。营销站侧重加载速度和搜索可见性；仪表盘用可复用组件处理丰富的界面状态，便于维护。
-An in-browser 3D editor where owners pose, light and render their Wassie NFT characters, then export high-resolution images. Built at Piqo Design for Krew Studios.	先看场地、已有灯具和直播方式，再决定哪些设备继续用、哪些需要补。灯光搭好后，按你的机位、肤色和直播流程单独调试，做出画面稳定、日常好用的演播室。
+An in-browser 3D editor where owners pose, light and render their Wassie NFT characters, then export high-resolution images. Built at Piqo Design for Krew Studios.	结合实际需求出发，对不同类型直播间，进行不同的设计，包含安装调色售后维护。
 NFT communities wanted an easy way to create custom artwork and social media content from their 3D assets, but existing tools required desktop software or lacked flexibility. Wassieverse Canvas needed browser-based 3D editing, wallet NFT import, real-time posing and rig manipulation, facial expression controls, professional lighting, high-quality image export, and performance that could support thousands of unique character models.	预算先花在镜头里看得出差别的地方。开工前核对表演区、走位、机位和已有设备，列清楚哪些要先解决，哪些可以等节目需要时再加。
-I developed a complete online 3D editor so users can customise their NFT characters entirely in the browser: wallet-based NFT importing, interactive rig controls, a facial expression editor, a professional lighting system, scene manipulation, high-resolution PNG export, and an optimised rendering pipeline for thousands of character variations.	搭建分三块：人物面光是基础，轮廓光和背景光按需要加，光束和灯光切换是选配。报价把复用、租赁、采购、运输和搭拆分开列。装好后，用你的相机和直播软件调曝光、白平衡与肤色，再按实际节目试播，留下常用灯位和预设。
+I developed a complete online 3D editor so users can customise their NFT characters entirely in the browser: wallet-based NFT importing, interactive rig controls, a facial expression editor, a professional lighting system, scene manipulation, high-resolution PNG export, and an optimised rendering pipeline for thousands of character variations.	搭建：人物面光，轮廓光和背景光，光束和舞美光。按照最出效果，最佳性价比方案进行落地安装。
 A cinematic landing page around an animated 3D character that reacts to scrolling, with custom shaders and a live Telegram feed. Delivered in under three weeks.	把舞台、走位、灯位和直播机位画在同一张图上。白天借自然光，日落后复核舞台灯和屏幕对肤色的影响。灯光、相机、音响与推流一起彩排。
 Laelaps needed more than a traditional marketing site: an immersive experience that communicated the project's personality while staying fast on desktop and mobile. That meant an interactive 3D hero, smooth scroll-driven storytelling, custom visual effects, responsive design, fast loading and rendering, and live Telegram community integration.	Laelaps 需要沉浸式网站来呈现品牌个性，同时保证桌面和移动端流畅。具体包括互动 3D 首屏、流畅的滚动叙事、自定义视效、响应式布局、快速加载渲染和实时 Telegram 社区动态。
 I built an interactive landing page centred on a fully animated 3D scene that reacts to scrolling for a cinematic product presentation: importing and optimising the character model, scroll-driven camera and object animations, custom GLSL shaders, a live Telegram feed, cross-device rendering performance, and a fully responsive experience delivered in under three weeks.	我以随滚动变化的全动画 3D 场景为核心，制作了电影感落地页。我导入并优化角色模型，实现滚动驱动的镜头与物体动画、自定义 GLSL 着色器和实时 Telegram 动态，优化跨设备渲染，并在三周内交付响应式网站。
@@ -248,12 +248,12 @@ Workflow automation builder	自动化流程编辑器
 Marketing website	舞台逆光
 Interactive workflow builder	局部亮度与高光
 Large dashboard state management	着色器兼容与推流负载
-Product interface	单人人像
-Design system	竖屏构图
-Team leadership	试播回看
+Product interface	多类型直播
+Design system	机位构图
+Team leadership	售后维护
 Unified brand experience	逆光与高光控制
-Scalable design system	肤色与镜片反光
-Cross-team coordination	竖屏走位与切场
+Scalable design system	肤色提亮
+Cross-team coordination	美颜精调
 Pixel-perfect responsive marketing pages	精确还原设计的响应式营销页面
 Component-driven dashboard architecture	组件化仪表盘架构
 Reusable UI library with multiple state variations	支持多种状态的可复用界面库
@@ -315,22 +315,22 @@ campaign & customer management, analytics, reporting	活动与客户管理、分
 drag-and-drop editing, responsive layouts, reusable blocks, live preview	拖放编辑、响应式布局、可复用内容块和实时预览
 visual flow editor, drag-and-drop nodes, branching logic, journey automation	可视化流程编辑、拖放节点、分支逻辑和自动化客户旅程
 responsive high-performance pages, product presentation, acquisition funnels	高性能响应式页面、产品展示与获客漏斗
-responsive drag-and-drop automation canvas for complex marketing flows with smooth interactions	先稳定相机曝光，再用亮度校正器的遮罩限定调整范围。切换遮罩预览检查边缘，避免背景变化影响人物肤色。
-balancing flexibility with usability while generating reliable email layouts	以同一机位画面为基准，分别调整曝光增益、对比度和 LUT。保存场景预设，并通过切场和手机回看检查色偏。
-datasets, filters, async requests, and analytics without losing responsiveness or maintainability	逐个启用滤镜，检查额外像素造成的边缘裁切。试播时观察渲染和编码丢帧，保留可快速恢复的基础场景。
-fully redesigned, responsive layouts, modern brand presentation, improved user journey	保留人物剪影和地面反射，避免灯束高光大面积溢出。
-new visual language, improved usability, consistent navigation, refined workflows	调整补光角度和强度，减轻镜片反光，保留肤色与衣物纹理。
-reusable components, typography, colour, spacing and layout standards	复核多人站位、人物移动范围和直播界面的遮挡区域。
-coordinated frontend implementation, stakeholder alignment, delivery milestones, consistent quality across releases	对比切场前后的亮度和色彩，并检查观众端画面的细节。
-seamless identity across marketing site and application (typography, colour, spacing, interaction patterns)	按舞台最亮的灯位试拍，保住灯束与轮廓，避免一味提亮背景。
-reusable components and standards that support future growth without losing consistency	用人像近景核对肤色和眼部细节，通过改变补光角度减轻镜片反光。
-designers, developers, and stakeholders aligned to the rebranding timeline	用实际走位排练检查裁切和界面遮挡，切换场景时复核亮度与色彩。
-WalletConnect, automatic NFT loading, model selection, asset management	先用基础面光照匀队形，共用轮廓灯。彩排时只给影响画面的暗区补灯。
-interactive joint controls, custom rig controller, real-time pose editing	先用一盏柔光灯，按需加反光板或轮廓灯。背景已有层次就沿用。
-blend shapes, model-bound variables, live updates, presets	沿用人物主光，用轮廓和背景色区分节目。有需要再租光束灯。
-directional, spot, and point lights with shadow controls	沿镜头路线检查亮暗和遮挡，先调现有灯的角度，确实照不到再加灯。
-one-click PNG export, hidden editor overlays, high-resolution social-ready output	用固定柔光和简单背景，按主播肤色和机位调好曝光、白平衡，保存成常用预设。
-rendering pipeline for 3,000+ unique NFT models with responsive editing	在表演区中心、边缘和走位点测照度，再用相机波形图检查人脸与背景的亮度。优先调整灯距、角度和柔光，暗区仍影响画面时再补灯。
+responsive drag-and-drop automation canvas for complex marketing flows with smooth interactions	对画面高光阴影进行优化调试，突出人物质感。
+balancing flexibility with usability while generating reliable email layouts	多机位、多机型的色彩空间同步，保证画面的清晰度和一致性
+datasets, filters, async requests, and analytics without losing responsiveness or maintainability	直播前进行压力测试，确保每个场景在直播中的正常表现。。
+fully redesigned, responsive layouts, modern brand presentation, improved user journey	突出轮廓，塑造立体感。
+new visual language, improved usability, consistent navigation, refined workflows	针对Solo，单播，团播不同风格调试不同效果。。
+reusable components, typography, colour, spacing and layout standards	针对不同人物站位，调试画面，达到画面均匀，肤色白皙。
+coordinated frontend implementation, stakeholder alignment, delivery milestones, consistent quality across releases	对调试完的直播间长期维护，售后解决相关问题。
+seamless identity across marketing site and application (typography, colour, spacing, interaction patterns)	不同灯光的衰弱进行光线调整。
+reusable components and standards that support future growth without losing consistency	通过专业调色工具对肤色进行提亮，突出人物立体感。
+designers, developers, and stakeholders aligned to the rebranding timeline	对快手中的单人和多人美颜按照主播的特点进行精调。
+WalletConnect, automatic NFT loading, model selection, asset management	面光均匀，显色高，还原主播肤色。
+interactive joint controls, custom rig controller, real-time pose editing	明暗关系，不同主次进行针对调整。
+blend shapes, model-bound variables, live updates, presets	快节奏动感灯效，渲染直播氛围。
+directional, spot, and point lights with shadow controls	多机位不同角度画面同步，色彩统一，还原画面美感，对灯具位置角度要求较高、
+one-click PNG export, hidden editor overlays, high-resolution social-ready output	追求稳定灯光，对直播间灯具进行统一，质量稳定性进行要求。
+rendering pipeline for 3,000+ unique NFT models with responsive editing	专业测光设备对每台灯具进行校准。
 custom joint controller for natural poses in the browser	用灰卡统一各机位的白平衡，比较同组灯具的冷暖和偏绿、偏品红差异。再看实际肤色、服装与红蓝氛围光，避免色光污染面部。
 GLSL with Three.js materials for visual quality without losing real-time performance	用实际直播帧率和快门试录，检查常用亮度、低亮度及调光过程中的横纹或闪烁。有问题就调整灯具的调光模式或相机设置，再复测。
 one-click PNG that hides editor UI and helpers for presentation-ready artwork	从主副机位和运镜路线检查灯具入镜、镜片反光和高光裁切。按实际节目顺序复测灯光切换，并记录灯位、亮度、色温与常用预设。

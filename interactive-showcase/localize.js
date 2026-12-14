@@ -322,14 +322,14 @@
   }
 
   const liveServices = {
-    'Full-stack architecture': '直播间配置诊断',
-    'Frontend development': '美颜与肤色调试',
-    'Backend development': '灯光与布景调整',
-    'Desktop application development': '相机与采集卡设置',
-    'Figma plugin development': '声卡与麦克风调试',
-    'API integration': '直播场景与素材配置',
-    'Performance optimisation': '推流卡顿排查',
-    'Product architecture': '开播前联调与复测',
+    'Full-stack architecture': '直播设备配置诊断',
+    'Frontend development': '美颜与肤色适配调试',
+    'Backend development': '灯光布景画风调整',
+    'Desktop application development': '相机画面高清设置',
+    'Figma plugin development': '直播声音响度调整',
+    'API integration': '直播素材配置定制',
+    'Performance optimisation': '推流异常排查',
+    'Product architecture': '开播前人员培训',
   };
 
   function hasProjectHeading(element, titles) {
@@ -343,35 +343,35 @@
   }
 
   const outdoorStageCopy = {
-    "Laelaps needed more than a traditional marketing site: an immersive experience that communicated the project's personality while staying fast on desktop and mobile. That meant an interactive 3D hero, smooth scroll-driven storytelling, custom visual effects, responsive design, fast loading and rendering, and live Telegram community integration.": "户外舞台从白天到入夜，照度和色温一直在变。不同相机切在一起，肤色和亮度容易跳变。扩声、直播收音和灯光秀也要按同一节目流程走。",
-    "I built an interactive landing page centred on a fully animated 3D scene that reacts to scrolling for a cinematic product presentation: importing and optimising the character model, scroll-driven camera and object animations, custom GLSL shaders, a live Telegram feed, cross-device rendering performance, and a fully responsive experience delivered in under three weeks.": "先勘察场地，确定台面、机位和设备位置，再配置灯光与收音。用灰卡和参考机位统一画面，把音乐、灯光提示和导播切换放进同一次彩排。",
-    "Interactive 3D hero": "从零规划室外大舞台",
-    "animated character, camera transitions, scroll-driven storytelling, real-time rendering": "按场地、表演走位和观众视线确定台面、机位及设备位置。",
-    "Scroll animations": "自然光与舞台光配合",
-    "smooth scene progression, camera interpolation, object animations, timeline interactions": "分别试白天、日落和夜间的补光，兼顾自然肤色和舞台气氛。",
-    "Custom shader effects": "多机位相机色彩统一",
-    "GLSL shaders, dynamic visuals, GPU-accelerated rendering, enhanced lighting": "先匹配画面配置和色彩空间，再用灰卡对齐曝光、白平衡和肤色。",
-    "Telegram integration": "整体声光同步",
-    "live feed, real-time project updates, community activity display": "在节目流程表标出音乐起点、灯光提示和切机点，彩排时逐段核对。",
-    "Responsive experience": "灯光秀设计落地",
-    "mobile optimisation, adaptive camera, cross-device compatibility": "把灯光场景写入控台，从现场和直播回看两边检查效果。",
+    "Laelaps needed more than a traditional marketing site: an immersive experience that communicated the project's personality while staying fast on desktop and mobile. That meant an interactive 3D hero, smooth scroll-driven storytelling, custom visual effects, responsive design, fast loading and rendering, and live Telegram community integration.": "针对不同时间段不同光源对画面进行正对性设置，确保和直播间的音画光正常。",
+    "I built an interactive landing page centred on a fully animated 3D scene that reacts to scrolling for a cinematic product presentation: importing and optimising the character model, scroll-driven camera and object animations, custom GLSL shaders, a live Telegram feed, cross-device rendering performance, and a fully responsive experience delivered in under three weeks.": "勘察场地、建模设计、灯光布置、LED布置、根据具体要求对舞台进行个性化设计、安装验收、机位布置、画面调试统一、户外声光调试、压力测试、直播交付、后期维护全套流程。",
+    "Interactive 3D hero": "从零规划设计大舞台",
+    "animated character, camera transitions, scroll-driven storytelling, real-time rendering": "按不同需求，不同内容针对性设计专属大舞台，达到直播效果。",
+    "Scroll animations": "桁架-LED-灯光安装",
+    "smooth scene progression, camera interpolation, object animations, timeline interactions": "针对设计的舞台内容，对现场桁架、LED和灯光全套安装服务，保证舞台效果落地。",
+    "Custom shader effects": "多机位色彩统一",
+    "GLSL shaders, dynamic visuals, GPU-accelerated rendering, enhanced lighting": "对现场使用专业色卡匹配画面配置和色彩空间，用专业灰卡对齐曝光、白平衡和肤色、针对不同时间段。不同光色对多相机如FX3 FX6 FX5 A7M4 A7M5等设备画面进行统一。",
+    "Telegram integration": "户外声光同步",
+    "live feed, real-time project updates, community activity display": "对户外舞台针对性的进行音响，灯光同步优化调整，保证直播间和现场的收音和舞台灯光的正常使用",
+    "Responsive experience": "灯光秀设计",
+    "mobile optimisation, adaptive camera, cross-device compatibility": "对户外舞台针对性的进行灯光秀设计，凸显舞台效果，保证灯光的画面美感。",
     "Scroll-based 3D storytelling": "日落前后的混合光",
-    "camera, model animation, and scene transitions synced to scroll position": "为白天、日落和入夜准备设置，检查逆光、背景过亮和肤色偏差。",
-    "Custom GLSL shaders": "不同相机的画面对齐",
-    "unique visual effects while keeping real-time rendering performance": "用参考机位对照全景和近景，逐台检查亮度与肤色，再验证切机效果。",
-    "Performance optimisation": "多光源对肤色的影响",
-    "geometry, materials, textures, and rendering tuned for desktop and mobile": "分开调人物面光、舞台氛围光和屏幕亮度，避免彩光溢到人物脸上。",
-    "Responsive 3D experience": "声光提示与直播同步",
-    "WebGL scene and UI adapted across screen sizes without losing composition": "彩排时核对音乐、灯光和切机点，再检查直播端音画延迟。"
+    "camera, model animation, and scene transitions synced to scroll position": "可提供专人现场跟播，针对现场不同的画面光的变化适时调整，保证画面质量。",
+    "Custom GLSL shaders": "多机位画面对齐",
+    "unique visual effects while keeping real-time rendering performance": "对照全景和近景，逐台检查亮度与肤色，验证效果。",
+    "Performance optimisation": "多光源调整",
+    "geometry, materials, textures, and rendering tuned for desktop and mobile": "分开人物面光、舞台氛围光和屏幕亮光，综合调整。",
+    "Responsive 3D experience": "声光与直播同步",
+    "WebGL scene and UI adapted across screen sizes without losing composition": "保证直播灯光的美感，和音话延时。"
   };
   const outdoorStageServices = {
     "Three.js development": "场地勘察与舞台规划",
     "React frontend development": "布景与灯位设计",
-    "WebGL & GLSL shader programming": "自然光与舞台光联调",
-    "Scroll animation system": "不同相机色彩统一",
-    "Performance optimisation": "现场扩声与直播收音联调",
-    "Responsive implementation": "灯光秀编排与控台落地",
-    "3D scene integration": "彩排、试播与播出交接"
+    "WebGL & GLSL shader programming": "光源联调",
+    "Scroll animation system": "色彩统一",
+    "Performance optimisation": "扩声与直播收音联调",
+    "Responsive implementation": "灯光秀编排",
+    "3D scene integration": "彩排、试播专人交接维护"
   };
 
   function translateText(text) {
@@ -387,9 +387,9 @@
     if (parent.matches('footer > span') && key === 'c-na.dev') next = '24';
     if (location.pathname === '/works/giftbede') {
       if (parent.closest('[data-photography-case]') && key === 'giftbe.de') next = 'Sony A7M5 · 重庆城市风光';
-      if (parent.matches('#cta-title') && next === '聊聊下一个项目') next = '聊聊你的拍摄需求';
-      if (parent.closest('section[aria-labelledby="cta-title"]') && next === '接受线上线下画面、声卡、电脑等专业调试预约') {
-        next = '欢迎通过邮件沟通拍摄地点、时间与照片用途。';
+      if (parent.matches('#cta-title') && next === '聊聊下一个项目') next = '聊聊你的需求';
+      if (parent.closest('section[aria-labelledby="cta-title"]') && next === '接受线上线下画面、声卡、电脑等专业直播调试预约') {
+        next = '欢迎通过邮件、微信沟通细节。';
       }
     }
     if (location.pathname === '/works/giftbede' && parent.matches('main > header p')) {
@@ -408,20 +408,20 @@
       next = copy[key];
     }
     if (location.pathname === '/works/maileroo') {
-      if (parent.closest('[data-audio-case]') && key === 'maileroo.com') next = '声卡调试与音色优化';
+      if (parent.closest('[data-audio-case]') && key === 'maileroo.com') next = '声卡调试';
       if (parent.matches('main > header p')) {
         if (key === 'Senior front-end developer') next = '直播音频调试';
         if (['·', '2023', 'Shipped 2023'].includes(key)) next = '';
       }
     }
-    if (key === 'Senior front-end developer' && hasProjectHeading(parent, ['Maileroo', '声卡调试与音色优化'])) {
+    if (key === 'Senior front-end developer' && hasProjectHeading(parent, ['Maileroo', '声卡调试'])) {
       next = '直播音频调试';
     }
     if (location.pathname === '/works/laelaps') {
       const article = parent.closest('article[aria-labelledby="cs-title"]');
       if (article && Object.hasOwn(outdoorStageCopy, key)) next = outdoorStageCopy[key];
       if (article && parent.closest('section[aria-labelledby="role"]') && Object.hasOwn(outdoorStageServices, key)) next = outdoorStageServices[key];
-      const headings = { problem: '室外搭建需求', built: '从设计到直播', screens: '搭建案例', hard: '多机位与声光联调', role: '一站服务' };
+      const headings = { problem: '室外搭建', built: '从设计到落地', screens: '搭建案例', hard: '技术特点', role: '一站式省心服务' };
       const sectionId = parent.id || parent.getAttribute('href')?.slice(1);
       if (article && Object.hasOwn(headings, sectionId)) next = headings[sectionId];
       if (article && key === 'laelaps.c-na.dev') next = '室外 · 大舞台搭建';
@@ -432,30 +432,29 @@
         if (following?.textContent === 'Shipped') next = '';
       }
       if (hero || article && parent.closest('aside')) {
-        const copy = { 'Graphics engineer, via Piqo Design': '室外直播间从设计到直播一站服务', '2019-2021': '2024-2026', Shipped: hero ? '' : '设计 · 搭建 · 直播', 'Krew Studios, via Piqo Design': '户外演出与直播团队', React: '相机与监看', TypeScript: '舞台灯光与控台', 'Three.js': '收音与直播推流' };
+        const copy = { 'Graphics engineer, via Piqo Design': '对户外大舞台进行设计搭建推流调试', '2024-2026': '2024-2026', Shipped: hero ? '' : '已交付', 'Krew Studios, via Piqo Design': '多个传媒公司大舞台搭建调试', React: '不同设备画面统一', TypeScript: '舞灯编程', 'Three.js': '无线推流' };
         if (Object.hasOwn(copy, key)) next = copy[key];
       }
     }
-    if (['Graphics engineer, via Piqo Design', '2019-2021'].includes(key) &&
+    if (['Graphics engineer, via Piqo Design', '2024-2026'].includes(key) &&
         hasProjectHeading(parent, ['Laelaps', '室外 · 大舞台搭建'])) {
-      next = key === '2019-2021' ? '2024-2026' : '室外直播间从设计到直播一站服务';
+      next = key === '2025-2026' ? '2024-2026' : '室外直播间从设计到直播一站服务';
     }
     if (location.pathname === '/works/wassieverse-canvas') {
       if (parent.closest('[data-stage-case]') && key === 'wassieverse.c-na.dev') next = '室内 · 演播厅搭建';
       if (parent.matches('main > header p') || parent.closest('[data-stage-case] aside, [data-stage-case] #role + ul')) {
         const copy = {
-          'Graphics engineer, via Piqo Design': '舞台与灯光联调',
-          '2019-2021': '2023-2026',
-          'Krew Studios, via Piqo Design': '舞台与直播场景',
-          Shipped: '场景联调',
-          React: '舞台灯光',
-          TypeScript: '人物柔光',
-          'Three.js': '机位监看',
-          'React Three Fiber': 'OBS Studio',
+          'Graphics engineer, via Piqo Design': '设计搭建调试完整演播厅',
+          '2024-2026': '2024-2026',
+          'Krew Studios, via Piqo Design': '重庆某海头部公会',
+          Shipped: '合作中',
+          React: '演播厅设计',
+          TypeScript: '灯光调试',
+          'React Three Fiber': '美颜调试和后期维护',
         };
         if (Object.hasOwn(copy, key)) next = copy[key];
       }
-      if (parent.closest('[data-stage-case] section[aria-labelledby="role"]') && key === 'Performance optimisation') next = '专属直播间画面调试';
+      if (parent.closest('[data-stage-case] section[aria-labelledby="role"]') && key === 'Performance optimisation') next = '不同直播风格画面调试';
       const stageHeadings = { problem: '预算与搭建需求', built: '高性价比搭建方案', hard: '灯光光源把控', role: '我们的搭建优势' };
       const sectionId = parent.id || parent.getAttribute('href')?.slice(1);
       if (Object.hasOwn(stageHeadings, sectionId)) next = stageHeadings[sectionId];
@@ -469,18 +468,18 @@
       }
       if (parent.matches('#screens, a[href="#screens"]')) next = '舞台效果图';
     }
-    if (['Graphics engineer, via Piqo Design', '2019-2021'].includes(key) &&
+    if (['Graphics engineer, via Piqo Design', '2024-2026'].includes(key) &&
         hasProjectHeading(parent, ['Wassieverse Canvas', '室内 · 演播厅搭建'])) {
-      next = key === '2019-2021' ? (location.pathname === '/works/wassieverse-canvas' ? '2023-2026' : '演出与直播 · 2023-2026') : '舞台与灯光联调';
+      next = key === '2024-2026' ? (location.pathname === '/works/wassieverse-canvas' ? '2024-2026' : '演出与直播 · 2024-2026') : '舞台与灯光联调';
     }
     if (location.pathname === '/works/solsta') {
       const copy = {
         'Senior front-end developer, freelance': '直播画面调试',
-        '2025': '竖屏直播',
-        'Shipped 2025': '舞台与人像',
-        'Solsta': '舞台表演与单人主播',
+        '2025': '2026',
+        'Shipped 2025': '长期服务中',
+        'Solsta': '团播和单播',
         'solsta.io': 'Kuaishou live',
-        'Webflow': '快手直播伴侣',
+        'Webflow': '快手直播伴侣特调',
         'Frontend architecture': '直播伴侣场景配置',
       };
       if (Object.hasOwn(copy, key) && (parent.matches('main > header p') || parent.closest('article aside, section[aria-labelledby="role"]'))) {
@@ -513,12 +512,12 @@
       }
       if (parent.matches('#screens, a[href="#screens"]')) next = '效果截图';
     }
-    if (['Full-stack engineer, via Piqo Design', '2019-2021', 'Shipped 2021', '300,000+', 'users', '·'].includes(key)
+    if (['Full-stack engineer, via Piqo Design', '2024-2026', 'Shipped 2021', '300,000+', 'users', '·'].includes(key)
         && hasProjectHeading(parent, ['Iconly Pro', 'Douyin Live'])) {
       const hero = parent.matches('main > header p');
       const copy = {
         'Full-stack engineer, via Piqo Design': '美颜调试师',
-        '2019-2021': '2024–2026',
+        '2024-2026': '2024–2026',
         'Shipped 2021': hero ? '' : '2024–2026',
         '300,000+': '直播画面',
         users: '调试',
@@ -528,7 +527,7 @@
     }
     if (['Senior front-end developer, freelance', 'Shipped 2026', '·'].includes(key)
         && hasProjectHeading(parent, ['Campaign Lark', 'OBS Studio'])) {
-      if (key === 'Senior front-end developer, freelance') next = 'OBS 直播调试师';
+      if (key === 'Senior front-end developer, freelance') next = 'OBS 直播调试';
       else if (parent.matches('main > header p')) next = key === '·' ? ' ' : '';
     }
     if (key === 'campaignlark.com' && parent.closest('a[href="' + obsStudioUrl + '"]')) {
@@ -540,7 +539,7 @@
     if (parent.closest('header') && key === 'SG') next = '24';
     if (parent.closest('header') && key === 'Sina Gholizadeh') next = '二十四调试';
     if (parent.matches('#contact > p.flex')) {
-      if (key === 'Available for full-time and freelance work') next = '接受兼职-远程-线下-线上等服务';
+      if (key === 'Available for full-time and freelance work') next = '接受-驻场-线下-线上等服务';
       else if (key === '·' || key === 'Remote · Open to relocation') next = '';
     }
     if (next !== text.data) text.data = next;
@@ -742,7 +741,7 @@
     const chapters = [
       ['photography-works', '摄影作品'],
       ['photography-process', '拍摄与调色'],
-      ['photography-services', '也欢迎找我互免约拍'],
+      ['photography-services', '摄影本质上是一种记录艺术。——奥古斯特·桑德'],
     ];
     function createChapter(index) {
       const [id, title] = chapters[index];
@@ -764,10 +763,10 @@
     const grid = document.createElement('div');
     grid.className = 'photography-grid';
     const photos = [
-      ['dusk-skyline', 2200, 1448, '暮色下亮起灯光的重庆天际线'],
-      ['river-light-trails', 2200, 1503, '重庆两江交汇处的城市夜景与船只光轨'],
-      ['golden-river', 1247, 2200, '金色江面旁的盘旋道路与黄色出租车'],
-      ['riverside-towers', 1633, 2200, '隔江望向红色楼群，近处是秋叶与枝干'],
+      ['dusk-skyline', 2200, 1448, '蓝调下亮起灯光的重庆天际线'],
+      ['river-light-trails', 2200, 1503, '重庆两江交汇处的夜景船只光轨'],
+      ['golden-river', 1247, 2200, '来福士旁的黄色出租车'],
+      ['riverside-towers', 1633, 2200, '晚枫映照下的重庆来福士'],
     ];
     for (const [name, width, height, description] of photos) {
       const frame = document.createElement('figure');
@@ -804,9 +803,9 @@
     const workflow = document.createElement('ul');
     workflow.className = 'photography-workflow';
     for (const line of [
-      '每一次的瞬间都是不可复制',
-      '每一下快门都是记录时间',
-      '每一次调色都是对内心的表达',
+      '构图与机位',
+      '光影与色彩',
+      '决定性瞬间',
     ]) {
       const item = document.createElement('li');
       item.textContent = line;
@@ -862,10 +861,10 @@
     gallery.dataset.localZh = 'floppy-photos';
     gallery.className = firstPhoto.className;
     const photos = [
-      ['dusk-skyline', '风光新手村', '绝美蓝调'],
-      ['river-light-trails', '重庆两江交汇处', '船过江心，留下一道亮线。'],
-      ['golden-river', '重庆江畔', '一辆黄色出租车拐进弯道。'],
-      ['riverside-towers', '重庆对岸江边', '隔着几片秋叶，看对岸的红楼。'],
+      ['dusk-skyline', '风光新手村', '蓝调拍摄'],
+      ['river-light-trails', '重庆两江交汇处', '船过江心。'],
+      ['golden-river', '重庆江畔', 'S弯。'],
+      ['riverside-towers', '重庆对岸江边', '晚枫映楼。'],
     ];
     for (const [name, place, description] of photos) {
       const row = document.createElement('figure');
@@ -884,7 +883,7 @@
       gallery.append(row);
     }
 
-    const equipment = findSection('Tech Stack', '技术栈');
+    const equipment = findSection('Tech Stack', '技术内容');
     if (equipment) equipment.querySelector('h2').textContent = '拍摄器材';
     const experience = findSection('Key Features', '服务场景');
     if (experience) {
@@ -900,20 +899,20 @@
   }
 
   const audioDevices = [
-    ['艾肯 iCON 声卡', 'icon-cube.webp', '先核对麦克风接口与输入增益，给讲话和演唱留出峰值余量，再分别检查耳返和直播电平。'],
-    ['IXI MEGA 路由', 'sign-in.webp', '按话筒、软件伴奏、耳机和推流输入逐项检查信号，避免同一路声音被 OBS 重复采集。'],
-    ['RME Babyface Pro', 'collaborators.webp', '在 TotalMix FX 中分别核对硬件输入、软件回放和输出子混音，让耳机监听与推流各走对应通道。'],
+    ['适配多种主流声卡的跳线', 'icon-cube.webp', '针对但不限于艾肯、娃娃脸、IXI、羚羊等声卡的采购安装走线等业务。'],
+    ['驱动跳线安装', 'sign-in.webp', '按照不同声卡的不同驱动跳线要求进行专项安装测试等业务。'],
+    ['机架安装调试', 'collaborators.webp', '针对主播主持不同场景的机架音色美化和后期售后维护等业务。'],
   ];
   const audioChecks = [
-    '输入电平：先用正常讲话和高声演唱试音，排查削波、底噪和接线问题。',
-    '监听与推流：分别检查耳机、伴奏、连麦和 OBS 采集，避免回声和重复收音。',
-    '人声音色：用均衡处理浑浊或刺耳频段，按需要加入去齿音和压缩，再通过录音与试播回听对比。',
+    '输入输出：试播试音，排查削波、底噪消除、去齿音等内容服务。',
+    '监听与推流：对耳机、伴奏、连麦和 OBS 采集，酷狗播放等直播问题进行处理。',
+    '人声音色：用均衡处理浑浊或刺耳频段，针对主持主播男女声线高音低频进行音色特调服务器。',
   ];
 
   function syncAudioCase() {
     const article = document.querySelector('[data-audio-case]');
     const windows = location.pathname === '/explore'
-      ? [...document.querySelectorAll('h1')].filter((h) => ['声卡调试', '声卡调试与音色优化'].includes(h.textContent.trim()))
+      ? [...document.querySelectorAll('h1')].filter((h) => ['声卡调试', '声卡调试音色优化'].includes(h.textContent.trim()))
         .map((h) => h.closest('div.mx-auto.flex')).filter(Boolean)
       : [];
     const projects = article ? [article] : windows;
@@ -934,7 +933,7 @@
         section.append(h2);
         return section;
       };
-      const devices = chapter('audio-devices', '声卡与调试实例', '01');
+      const devices = chapter('audio-devices', '声卡直播调试', '01');
       for (const [title, file, copy] of audioDevices) {
         const figure = document.createElement('figure');
         figure.className = 'floppy-photo audio-device';
@@ -958,12 +957,12 @@
       }
       anchor.before(devices);
       if (article) {
-        const checks = chapter('audio-checks', '声卡调试难点', '02');
-        const services = chapter('audio-services', '我能为你的直播间做什么', '03');
+        const checks = chapter('audio-checks', '声卡特调', '02');
+        const services = chapter('audio-services', '我能为你的直播声音做什么', '03');
         for (const [section, items] of [[checks, audioChecks], [services, [
-          '调试麦克风增益、耳返、伴奏和推流路由。',
+          '调试麦克风、耳返、伴奏和推流路由。',
           '按讲话、唱歌或连麦场景调整人声均衡与动态。',
-          '试播回听，并记录可复用的设置和开播前检查步骤。',
+          '试播回听，长期维护。',
         ]]]) {
           const list = document.createElement('ul');
           list.className = 'photography-workflow';
@@ -1017,13 +1016,13 @@
     heading.textContent = obsCase ? 'OBS 插件调试难点' : '直播调试难点';
     const list = document.createElement('dl');
     const challenges = obsCase ? [
-      ['亮度校正器', '用遮罩限定亮度调整区域，检查边缘过渡和高光细节。'],
-      ['OBS 调色器', '用曝光、对比度、LUT 和预设统一机位色彩，切场后复核肤色。'],
-      ['着色器特效滤镜', '检查额外像素与滤镜顺序，在试播中验证边缘和渲染负载。'],
+      ['亮度校正器', '用遮罩限定亮度调整区域，检查画面细节。'],
+      ['OBS 调色器', '用曝光、对比度、LUT 和预设统一机位色彩，调整肤色。'],
+      ['着色器特效滤镜', '额外的不同着色处理。'],
     ] : [
-      ['画面一致性', '统一相机与采集卡的分辨率、帧率和色彩范围，用预览与手机端回看来核对偏色和裁切。'],
-      ['多路信号与切场', '按机位和用途命名信号源，检查竖屏安全区，并预演主信号中断时的备用场景。'],
-      ['推流稳定性', '试播时同时观察渲染、编码和网络丢帧，按瓶颈调整素材复杂度、帧率或码率。'],
+      ['画面一致性', '相机分辨率、帧率和色彩范围，纠正色偏。'],
+      ['多路信号画面同步', '多机位多信号源，不同场景的不同色彩空间同步。'],
+      ['推流稳定性', '直播前压力测试，试播确保正式直播的稳定性。'],
     ];
     for (const [title, description] of challenges) {
       const term = document.createElement('dt');
