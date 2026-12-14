@@ -5,6 +5,16 @@
   // Keep every tab title free of the original author's name, including
   // metadata applied later by React. Run before waiting for page assets.
   function cleanPageTitle() {
+    const seoTitle = document.querySelector('meta[name="showcase-seo-title"]')?.content;
+    const seoDescription = document.querySelector('meta[name="showcase-seo-description"]')?.content;
+    if (seoTitle) {
+      if (document.title !== seoTitle) document.title = seoTitle;
+      for (const selector of ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) {
+        const meta = document.querySelector(selector);
+        if (meta && seoDescription && meta.content !== seoDescription) meta.content = seoDescription;
+      }
+      return;
+    }
     const cleaned = document.title.replace(/\bSina\s+Gh?olizadeh\b/gi, '')
       .replace(/\bsina-developer\b/gi, '').replace(/\bSina(?:'s)?\b/gi, '')
       .replace(/Case study/gi, '案例详情').split(/\s*[·|]\s*/).map(part => part.trim()).filter(Boolean).join(' · ');

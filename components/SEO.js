@@ -5,6 +5,7 @@ import { isHttpLink, loadExternalResource } from '@/lib/utils'
 import Head from 'next/head'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
+import { isSearchIndexablePost } from '@/lib/site/search-index'
 
 /**
  * 页面的Head头，有用于SEO
@@ -131,7 +132,9 @@ const SEO = props => {
         name='viewport'
         content='width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0'
       />
-      <meta name='robots' content='follow, index, max-snippet:-1, max-image-preview:large, max-video-preview:-1' />
+      <meta name='robots' content={post && !isSearchIndexablePost(post)
+        ? 'noindex, follow'
+        : 'follow, index, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
       <meta charSet='UTF-8' />
       <meta name='format-detection' content='telephone=no' />
       <meta name='mobile-web-app-capable' content='yes' />
@@ -282,7 +285,7 @@ export const generateStructuredData = (
     '@type': 'WebSite',
     name: siteInfo?.title,
     ...(alternateName && { alternateName }),
-    description: siteInfo?.description,
+    description: meta?.description || siteInfo?.description,
     url: siteUrl,
     author: {
       '@type': 'Person',
@@ -369,7 +372,7 @@ const getSEOMeta = (props, router, locale) => {
       return {
         title: siteConfig('SEO_HOME_TITLE', null, NOTION_CONFIG) ||
           `${siteInfo?.title} | ${siteInfo?.description}`,
-        description: `${siteInfo?.description}`,
+        description: siteConfig('SEO_HOME_DESCRIPTION', null, NOTION_CONFIG) || `${siteInfo?.description}`,
         image: `${siteInfo?.pageCover}`,
         slug: '',
         type: 'website'
@@ -459,7 +462,7 @@ const getSEOMeta = (props, router, locale) => {
         : post?.category
       return {
         title: post
-          ? `${post?.title} | ${siteInfo?.title}`
+          ? `${post?.title || '调试资料'} | ${siteInfo?.title}`
           : `${siteInfo?.title} | loading`,
         description: post?.summary,
         type: post?.type,

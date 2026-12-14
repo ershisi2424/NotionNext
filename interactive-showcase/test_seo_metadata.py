@@ -2,10 +2,20 @@ import unittest
 from xml.etree import ElementTree
 
 from mirror import ROUTES
-from seo_metadata import crawl_response, SITE_URL, NAMESPACE
+from seo_metadata import crawl_response, prepare_search_metadata, SITE_URL, NAMESPACE
 
 
 class CrawlMetadataTests(unittest.TestCase):
+    def test_service_metadata_is_server_rendered_and_idempotent(self):
+        original = b'<html><head><title>Old</title><meta name="description" content="Developer"><link rel="canonical" href="https://old.example"></head><body>Content</body></html>'
+        updated = prepare_search_metadata(original, '/')
+        self.assertIn('直播调色'.encode(), updated)
+        self.assertNotIn(b'Developer', updated)
+        self.assertNotIn(b'old.example', updated)
+        self.assertIn((SITE_URL + '/').encode(), updated)
+        self.assertEqual(updated, prepare_search_metadata(updated, '/'))
+        self.assertEqual(original, prepare_search_metadata(original, '/tank'))
+
     def test_root_index_discovers_both_sites(self):
         content_type, body = crawl_response('/sitemap.xml')
         self.assertTrue(content_type.startswith('application/xml'))

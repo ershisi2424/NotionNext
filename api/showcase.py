@@ -23,6 +23,12 @@ class handler(ChineseMirror):
         original = next((value for key, value in pairs if key == '__showcase_path'), route.path)
         query = urlencode([(key, value) for key, value in pairs if key not in ('__showcase_path', 'path') and not key.startswith('_vercel_')])
         self.path = original + ('?' + query if query else '')
+        if original.startswith(('/article/', '/category/', '/tag/')) or original in ('/archive', '/category', '/tag'):
+            self.send_response(301)
+            self.send_header('Location', '/blog' + self.path)
+            self.send_header('Content-Length', '0')
+            self.end_headers()
+            return
         metadata = crawl_response(original)
         if metadata:
             content_type, body = metadata

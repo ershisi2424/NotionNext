@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from mirror import Mirror, ThreadingHTTPServer
+from seo_metadata import prepare_search_metadata
 
 ROOT = Path(__file__).resolve().parent
 LOCALIZATION = b'<link rel="preload" href="/__zh/messages.tsv" as="fetch" crossorigin="anonymous"><link rel="stylesheet" href="/__zh/localize.css"><script defer src="/__zh/localize.js"></script>'
@@ -43,6 +44,7 @@ class ChineseMirror(Mirror):
             self.wfile.write(content)
 
     def prepare_document(self, content):
+        content = prepare_search_metadata(content, self.path)
         # 只传入博客入口。文章、主题、静态资源和同步仍由原博客服务提供。
         blog = f'<meta name="notion-blog-url" content="{escape(self.blog_url, quote=True)}">'.encode()
         return content.replace(b"</head>", blog + LOCALIZATION + b"</head>", 1)

@@ -20,8 +20,9 @@ const BLOG = {
   BIO: process.env.NEXT_PUBLIC_BIO || '一个普通的打工人', // 作者简介
   LINK: process.env.NEXT_PUBLIC_LINK || 'https://www.242424.help', // 网站地址
   SEO_SITE_ALTERNATE_NAME: '二十四直播调试',
-  SEO_HOME_TITLE: '二十四调试 | OBS 直播排障、相机参数与 LUT 工具',
-  KEYWORDS: process.env.NEXT_PUBLIC_KEYWORD || '二十四/支援', // 网站关键词 英文逗号隔开
+  SEO_HOME_TITLE: '直播调色与直播间画面调试资料 | 二十四调试',
+  SEO_HOME_DESCRIPTION: '二十四调试提供直播调色、肤色美颜精调、多机位色彩匹配与直播灯光调试服务，并分享 OBS 排障、索尼相机参数与 LUT 使用资料。支持远程调试与重庆线下服务，按实际设备和直播场景沟通方案。',
+  KEYWORDS: process.env.NEXT_PUBLIC_KEYWORD || '直播调色,直播间调色,直播画面调试,直播美颜调试,肤色校正,多机位色彩匹配,OBS调色,直播灯光调试,重庆直播调试', // 网站关键词 英文逗号隔开
   BLOG_FAVICON: process.env.NEXT_PUBLIC_FAVICON || '/favicon.ico', // blog favicon 配置, 默认使用 /public/favicon.ico，支持在线图片，如 https://img.imesong.com/favicon.png
   BEI_AN: process.env.NEXT_PUBLIC_BEI_AN || '', // 备案号 闽ICP备XXXXXX
   BEI_AN_LINK: process.env.NEXT_PUBLIC_BEI_AN_LINK || 'https://beian.miit.gov.cn/', // 备案查询链接，如果用了萌备等备案请在这里填写

@@ -26,20 +26,23 @@ describe('generateSitemapXml', () => {
       allPages: [
         {
           slug: '/hello-world',
+          title: '直播调色', type: 'Post', status: 'Published',
           publishDay: '2026-02-20'
         },
         {
           slug: 'https://external.com/landing',
+          title: '外部页面', type: 'Page', status: 'Published',
           publishDay: '2026-02-20'
         },
         {
           slug: 'https://example.com/internal/page',
+          title: '内部页面', type: 'Page', status: 'Published',
           publishDay: 'invalid-date'
         }
       ]
     })
 
-    expect(writeSpy).toHaveBeenCalledTimes(2)
+    expect(writeSpy).toHaveBeenCalledTimes(3)
 
     const xml = writeSpy.mock.calls[0][1]
     expect(xml).toContain('<loc>https://example.com/hello-world</loc>')
