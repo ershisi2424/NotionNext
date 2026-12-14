@@ -46,6 +46,8 @@ def prepare_search_metadata(content, path):
 
 
 def crawl_response(path):
+    if path == '/google77e9676814df35db.html':
+        return 'text/html; charset=utf-8', b'google-site-verification: google77e9676814df35db.html'
     if path == '/robots.txt':
         body = f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n'
         return 'text/plain; charset=utf-8', body.encode('utf-8')
